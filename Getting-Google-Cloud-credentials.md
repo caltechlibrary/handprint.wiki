@@ -16,13 +16,13 @@ After it's created, you will see a Dashboard page similar to the one shown in th
 <img src="https://github.com/caltechlibrary/handprint/raw/master/.graphics/google-cloud-platform-api-option.png">
 </p>
 
-This will lead to a page where with an item at the top named "Add APIs and Services":
+Select the "Dashboard" subitem under the "APIs & Services" item.  This will lead to a new page which is mostly empty and has 3 items along the left-hand column.  One of those items is "Credentials". Click on that item.
 
 <p align="center">
-<img src="">
+<img src="https://github.com/caltechlibrary/handprint/raw/master/.graphics/google-create-credentials.png">
 </p>
 
-Click on the "Add APIs and Services". In the page that comes up, find or search for "Cloud Vision API".
+Click on the "Create credentials" button to produce a drop-down menu, and select "API key" from that menu.
 
 <p align="center">
 <img src="">
