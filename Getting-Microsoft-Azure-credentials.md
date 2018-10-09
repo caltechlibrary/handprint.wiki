@@ -1,3 +1,5 @@
+To sign up for Azure and obtain a key, visit [https://portal.azure.com](https://portal.azure.com) and sign in using your Caltech Access email address/login.  (Note: you will need to turn off browser security plugins such as Ad&nbsp;Block and uMatrix if you have them, or else the site will not work.)  It will redirect you to the regular Caltech Access login page and then (after you log in) back to the Microsoft Azure Dashboard [https://portal.azure.com](https://portal.azure.com), from where you can create credentials.
+
 The Microsoft Azure Dashboard looks somewhat like this:
 
 <p align="center">
