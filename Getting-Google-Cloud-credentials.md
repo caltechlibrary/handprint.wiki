@@ -30,3 +30,34 @@ The credentials screen will have 3 sections listed across the top: "Credentials"
 <img width="500px" src="https://github.com/caltechlibrary/handprint/raw/master/.graphics/google-oauth-consent-info.png">
 </p>
 
+## 4. Get the client credentials
+
+After clicking **Save** on the previous page, the next screen will show the current credentials.  It should have one key (or more, if this is not the first one you've created).  
+
+<p align="center">
+<img width="500px" src="https://github.com/caltechlibrary/handprint/raw/master/.graphics/google-api-create-credentials-button.png">
+</p>
+
+Under the 3 sections listed across the top, there is a blue button titled **Create credentials**.  Click it, and in the pop-up menu that is shown, select "OAuth client ID".
+
+<p align="center">
+<img width="500px" src="https://github.com/caltechlibrary/handprint/raw/master/.graphics/google-oauth-create-client-id.png">
+</p>
+
+Next, there will be a screen with a bunch of radio boxes on it:
+
+<p align="center">
+<img width="500px" src="https://github.com/caltechlibrary/handprint/raw/master/.graphics/google-create-oauth-client-id.png">
+</p>
+
+Select "Other", fill in the name field that is presented upon selected "Other" (you can use any name, such as "Handprint client"), and click the **Create** button at the bottom.
+
+5. Download the credentials JSON file
+
+After clicking **Create** on the previous screen, there will be a pop-up dialog that summarizes the OAuth client id that was just created. Click **OK** on this screen to get to the next page.  This will look like one of the previous screen, but now there will be a new entry, for "OAuth 2.0 client IDs".  Look to the far right of the ID you just created, and find the download button &ndash; it looks like a downward-pointing arrow.  Click the arrow, and it will download a `.json` file.
+
+<p align="center">
+<img width="600px" src="https://github.com/caltechlibrary/handprint/raw/master/.graphics/google-download-json.png">
+</p>
+
+
