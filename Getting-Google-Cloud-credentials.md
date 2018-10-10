@@ -40,6 +40,7 @@ Click on the "Select..." button and select "New service account", which should b
 
 The previous step should have resulted in a JSON file being downloaded to your computer.  Check that the file contents look something like this:
 
+```
 {
   "type": "service_account",
   "project_id": "my-project-1533599323905",
@@ -52,6 +53,7 @@ The previous step should have resulted in a JSON file being downloaded to your c
   "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
   "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/handprint-demo-916%40my-project-1533599323905.iam.gserviceaccount.com"
 }
+```
 
 Rename the JSON file to `google_credentials.json` and move that file into the credentials directory used by Handprint. As described in the [README file](https://github.com/caltechlibrary/handprint), by default, Handprint looks for credentials in a directory named `creds` within the directory where Handprint is installed, but you can use another directory if you run `handprint` with the `-c` option.
 
