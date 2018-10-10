@@ -29,7 +29,7 @@ The next page should look something like this:
 <img  width="500px" src="https://github.com/caltechlibrary/handprint/raw/master/.graphics/google-gcp-create-service-account-key.png">
 </p>
 
-Click on the "Select..." button and select "New service account", which should be the only option in the pop-up menu anyway.  Give this new service account a name in the "Service account name" field, and then under "Role", click the "Select a role" button and pick "Project" **>** "Owner" as the role.  Finally, click the **Create** button at the bottom.
+Click on the "Select..." button and select "New service account", which should be the only option in the pop-up menu anyway.  Give this new service account a name in the "Service account name" field, and then under "Role", click the "Select a role" button and pick "Project"&nbsp;**>**&nbsp;"Owner" as the role.  Finally, click the **Create** button at the bottom.
 
 <p align="center">
 <img  width="500px" src="https://github.com/caltechlibrary/handprint/raw/master/.graphics/google-gcp-role.png">
