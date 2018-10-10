@@ -2,7 +2,7 @@ To enable the use of the Google OCR API, first you must create the necessary cre
 
 ## 1.  Create a project in Google GCP
 
-Visit the [Google GCP page for creating service accounts](https://console.cloud.google.com/apis/credentials/serviceaccountkey) and begin by clicking the project menu in the top blue bar in-between the name "Google Cloud Platform" and search field:
+Visit the [Google GCP page for creating service accounts](https://console.cloud.google.com/apis/credentials/serviceaccountkey).  Click the project pull-down menu in the top blue bar, located in-between the name "Google Cloud Platform" and search field &ndash; look for the small white down arrow in the screenshot below:
 
 <p align="center">
 <img  width="500px" src="https://github.com/caltechlibrary/handprint/raw/master/.graphics/google-gcp-create-service-account-key.png">
