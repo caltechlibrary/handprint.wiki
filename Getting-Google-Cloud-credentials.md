@@ -85,4 +85,4 @@ Click "Add billing account". Sign up for $300 of free credit:
 <img  width="600px" src="https://github.com/caltechlibrary/handprint/raw/master/.graphics/google-gcp-free.png">
 </p>
 
-In the next screen, which will contain a form for filling in your account information, select "Individual" as the "Account type", and fill in the rest with information such as address and a credit card.  The card will not be charged even after the free trial ends; Google does not autocharge but rather uses the card as a way to weed out robots.
+In the next screen that follows after that one, which will contain a form for filling in your account information, select "Individual" as the "Account type", and fill in the rest with information such as address and a credit card.  The card will not be charged even after the free trial ends; Google does not autocharge but rather uses the card as a way to weed out robots.
