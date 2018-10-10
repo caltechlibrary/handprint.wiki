@@ -60,4 +60,6 @@ After clicking **Create** on the previous screen, there will be a pop-up dialog 
 <img width="600px" src="https://github.com/caltechlibrary/handprint/raw/master/.graphics/google-download-json.png">
 </p>
 
+6. Rename the JSON file
 
+Rename the JSON file to `google_credentials.json` and move that file into the credentials directory used by Handprint. As described in the [README file](https://github.com/caltechlibrary/handprint), by default, Handprint looks for credentials in a directory named `creds` within the directory where Handprint is installed, but you can use another directory if you run `handprint` with the `-c` option.
