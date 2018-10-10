@@ -52,7 +52,7 @@ Next, there will be a screen with a bunch of radio boxes on it:
 
 Select "Other", fill in the name field that is presented upon selected "Other" (you can use any name, such as "Handprint client"), and click the **Create** button at the bottom.
 
-5. Download the credentials JSON file
+## 5. Download the credentials JSON file
 
 After clicking **Create** on the previous screen, there will be a pop-up dialog that summarizes the OAuth client id that was just created. Click **OK** on this screen to get to the next page.  This will look like one of the previous screen, but now there will be a new entry, for "OAuth 2.0 client IDs".  Look to the far right of the ID you just created, and find the download button &ndash; it looks like a downward-pointing arrow.  Click the arrow, and it will download a `.json` file.
 
@@ -60,6 +60,6 @@ After clicking **Create** on the previous screen, there will be a pop-up dialog 
 <img width="600px" src="https://github.com/caltechlibrary/handprint/raw/master/.graphics/google-download-json.png">
 </p>
 
-6. Rename the JSON file
+## 6. Rename the JSON file
 
 Rename the JSON file to `google_credentials.json` and move that file into the credentials directory used by Handprint. As described in the [README file](https://github.com/caltechlibrary/handprint), by default, Handprint looks for credentials in a directory named `creds` within the directory where Handprint is installed, but you can use another directory if you run `handprint` with the `-c` option.
