@@ -57,3 +57,32 @@ The previous step should have resulted in a JSON file being downloaded to your c
 
 
 Rename the JSON file to `google_credentials.json` and move that file into the credentials directory used by Handprint. As described in the [README file](https://github.com/caltechlibrary/handprint), by default, Handprint looks for credentials in a directory named `creds` within the directory where Handprint is installed, but you can use another directory if you run `handprint` with the `-c` option.
+
+
+## 4. Enable billing
+
+Billing needs to enabled before the account can be used for accessing Google cloud API resources.  Go back to the [GCP dashboard]() and look for the "Billing" option in the left-hand list:
+
+<p align="center">
+<img  width="500px" src="https://github.com/caltechlibrary/handprint/raw/master/.graphics/google-gcp-billing.png">
+</p>
+
+The page that comes next will probably say that there is no billing account associated with the project:
+
+<p align="center">
+<img  width="500px" src="https://github.com/caltechlibrary/handprint/raw/master/.graphics/google-gcp-no-billing.png">
+</p>
+
+Click "Manage billing accounts".  The next screen should look like this:
+
+<p align="center">
+<img  width="500px" src="https://github.com/caltechlibrary/handprint/raw/master/.graphics/google-gcp-add-billing-account.png">
+</p>
+
+Click "Add billing account". Sign up for $300 of free credit:
+
+<p align="center">
+<img  width="500px" src="https://github.com/caltechlibrary/handprint/raw/master/.graphics/google-gcp-free.png">
+</p>
+
+In the next screen, which will contain a form for filling in your account information, select "Individual" as the "Account type", and fill in the rest with information such as address and a credit card.  The card will not be charged even after the free trial ends; Google does not autocharge but rather uses the card as a way to weed out robots.
