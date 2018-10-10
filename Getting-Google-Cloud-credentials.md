@@ -38,5 +38,20 @@ Click on the "Select..." button and select "New service account", which should b
 
 ## 3. Rename the JSON file
 
-The previous step should have resulted in a JSON file being downloaded to your computer.  Rename the JSON file to `google_credentials.json` and move that file into the credentials directory used by Handprint. As described in the [README file](https://github.com/caltechlibrary/handprint), by default, Handprint looks for credentials in a directory named `creds` within the directory where Handprint is installed, but you can use another directory if you run `handprint` with the `-c` option.
+The previous step should have resulted in a JSON file being downloaded to your computer.  Check that the file contents look something like this:
+
+{
+  "type": "service_account",
+  "project_id": "my-project-1533599323905",
+  "private_key_id": "79e2e3c5ca55989a86001f0463bd159711b73042",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDYnY25oavHUuy1\nkNm7aSfvf6Dv4WFow5ZCedwTAF4hF+3e9rXfpx7FnmC0MwyvzuGVyTfgqGw8XdIF\nk5WdsqQWrssZQ0oFrRNOfLjRCVukK6vuoSAqG+FNL06nIIqS+XrC/lrHM/psrewU\njBTYSIjJVD2EUZIHj5APwfoDAZEejZw5vExNckXkQ4gCSdK43DAKvJXIE6/I2BA1\nAqYxzTiXGHXDr0cdVWZToj/jkuLPph8IT4KZhZJQLolmVTUsrEpYVNyoK7ftRuYg\naJFPOji4GU/l44MHXCVL6GG7L42gkQyKaJ1i3RBvSq2osQ3TGWyihOhABJ57iwGn\ndr+erELVAgMBAAECggEAGY7JXIgnQO7XT/rlvbeEBz2LSxJQEHDXR0OihDlsYcI1\nhjOctOU+e7mallhZnFqwAiDKL38fuiWltJO7uO4Nb0GzY+ktECtiFkYf9kYA4odm\nk1K+fUlp1VYKFS0BPKMj6WLiahOHbhA9RRVcFkLEpOCEG5sWPD8jk8Bi07z5Ft4N\n0rrU7tzA5NgMtva1EGv7777xnldQ7DUL6zc/jY106fLU9wOiFEiCaIqpa8brS76o\nASFgDfWczVe1d/GTMkKbbCtJdMc8ijjSAwM10VRXO97XeLT2C3f7IAk2HnASgX3/\nh5SdsRy2/Ct3RbeuZQUQ/Qde5Na/aUyJLJXm8gQ8cQKBgQD5Mnjo/lcqKvsTDVJI\nvLr/KTw77HYb3hyyRd39G5mnQBJTz4q6mQejC1AmAbss3UYOEEniw+ZVFlQ85jMJ\nJZQlu/LeFE5YwRDiz3biIUlzQAbtGYlKmbJ4TRRdodtKXDK0tL/7b7FiQZqx5I3Q\n+1sUbNArSq/yACDPNLs3WPqTTQKBgQDeh2Hbh9yYARgRqyQRKBPevBgq75CO2cx2\naHmSMyc4TT/O07pOLdeDyBQPTnjXFNuYzCSBz9bd6ZFezbwhq7E9iAPZujI/ZC7a\nplYWQb/z9fmtQRtGkUCCGs8cbXsZYnI04zYSxWL/vc3MWdDllSItsn2zRIBiH0ee\nH+3rkBiZqQKBgQDs0/btF6snPCnZdXOaBSOClGHWYWfuHC0RkCzk+3IP7Wh9lmS1\n6fHEFmBZfpOwk6qcewZ9KMiiXNI5/lzKeJhPNEwgmxPKbdHqfFjzl8cCbPsoInjE\nGUXv5vFP+x85kF3wN0etYf0m8EpgfmH5Fqj8xF0ih5ynVU/ZHLhAZaPekQKBgE1G\nKf838KyARMFt8rpadnv0SVgvlL1meI/tu7m/NbFhcfT6pUmctag3hG/ESkY2IgOv\ncEX7zJuHDkojm1795jB92Qh0lhpZScP32xEjh+rJ0ggOAdDBg+sqMB2pDwRDoXEo\nLZDbJoO0f5Ck59uxrAq+XtQvx31La21HnTEd+szxAoGBAKLq8g/VFInAhTzKkRZk\n7WP7yDGpWvdZg+4I/Eyp1PSnsw2TumG3EnjubBHybimNnf3f3zaPbA2i9p1SEQC+\n8SPW41QDkR2LqcZ9HZs4NW7gBlMQ99R7elrEzPjhUu4qg35B2+ZbAMLY2MttZqdM\ndAa2iAJpYkumjMqjZBR//HL0\n-----END PRIVATE KEY-----\n",
+  "client_email": "handprint-demo-916@my-project-1533599323905.iam.gserviceaccount.com",
+  "client_id": "101550716014308063202",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/handprint-demo-916%40my-project-1533599323905.iam.gserviceaccount.com"
+}
+
+Rename the JSON file to `google_credentials.json` and move that file into the credentials directory used by Handprint. As described in the [README file](https://github.com/caltechlibrary/handprint), by default, Handprint looks for credentials in a directory named `creds` within the directory where Handprint is installed, but you can use another directory if you run `handprint` with the `-c` option.
 
