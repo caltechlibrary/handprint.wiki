@@ -6,8 +6,6 @@ Before you create any service accounts, the Microsoft Azure Dashboard looks some
 <img alt="Azure Dashboard" src="https://github.com/caltechlibrary/handprint/raw/master/.graphics/azure-no-resources.png">
 </p>
 
-## 1. Create a service account
-
 To create a service account, first click on the blue **Create Resources** button.  This will lead to a page where you select resources that looks somewhat like this:
 
 <p align="center">
