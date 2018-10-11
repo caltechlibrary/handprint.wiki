@@ -34,4 +34,4 @@ Finally, after the form is done, you should be able to click on the resource nam
 <img src="https://github.com/caltechlibrary/handprint/raw/master/.graphics/azure-get-keys.png">
 </p>
 
-Double-check that the API endpoint begins with `https://westus.api.cognitive.microsoft.com` in Section 2 and then click on the `Keys` link in Section 1. The key will be a string such as `"18de248475134eb49ae4a4e94b93461c"`. The next page will provide two keys.  You can copy either one and use it in the `microsoft.json` file described in the [instructions for installing Handprint](https://github.com/caltechlibrary/handprint).
+Double-check that the API endpoint begins with `https://westus.api.cognitive.microsoft.com` in Section 2 and then click on the **Keys** link in Section 1. The key will be a string such as `"18de248475134eb49ae4a4e94b93461c"`. The next page will provide two keys.  You can copy either one and use it in the `microsoft.json` file described in the [instructions for installing Handprint](https://github.com/caltechlibrary/handprint).
