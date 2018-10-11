@@ -1,0 +1,1 @@
+The process explained in the [Amazon documentation](https://docs.aws.amazon.com/rekognition/latest/dg/getting-started.html) requires getting an AWS account and an IAM user, then enabling an access key.
