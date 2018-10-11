@@ -1,10 +1,12 @@
-To sign up for Azure and obtain a key, visit [https://portal.azure.com](https://portal.azure.com) and either sign in using your Caltech Access email address/login, or create a new account.  (Note: you will need to turn off browser security plugins such as Ad&nbsp;Block and uMatrix if you have them, or else the site will not work.)  It will redirect you to the regular Caltech Access login page and then (after you log in) back to the Microsoft Azure Dashboard [https://portal.azure.com](https://portal.azure.com), from where you can create credentials.
+To sign up for Azure and obtain a key, visit [https://portal.azure.com](https://portal.azure.com) and either sign in using your Caltech Access email address/login, or create a new account.  (Note: you will need to turn off browser security plugins such as Ad&nbsp;Block and uMatrix if you have them, or else the site will not work.)  If you use your Caltech Access login, the Azure portal will redirect you to the regular Caltech Access login page and then (after you log in) back to the Microsoft Azure Dashboard [https://portal.azure.com](https://portal.azure.com), from where you can create credentials.  Otherwise, if you create a new account, after going through the various screens, you will also end up on the Dashboard page.
 
 The Microsoft Azure Dashboard looks somewhat like this:
 
 <p align="center">
 <img alt="Azure Dashboard" src="https://github.com/caltechlibrary/handprint/raw/master/.graphics/azure-dashboard.png">
 </p>
+
+## 1. Create a service account
 
 To create a service account, first click on **+ Create a Resource**.  This will lead to a page where you select resources that looks somewhat like this:
 
