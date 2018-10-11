@@ -18,7 +18,9 @@ Click **AI + Machine Learning**; this will bring up a list of "Featured" options
 <img alt="Azure Dashboard" src="https://github.com/caltechlibrary/handprint/raw/master/.graphics/azure-start-free-account.png">
 </p>
 
-Click **Start Free**, then click through to fill out account information and identification.
+Click **Start Free**, then click through to fill out account information and identification.  It will require a phone number and a credit card, but you won't be charged anything.
+
+After all that's done, you will once again be put back to the Portal Dashboard.
 
 <p align="center">
 <img src="https://github.com/caltechlibrary/handprint/raw/master/.graphics/azure-create-computer-vision.png">
