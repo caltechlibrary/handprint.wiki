@@ -20,7 +20,7 @@ Click **AI + Machine Learning**; this will bring up a list of "Featured" options
 
 Click **Start Free**, then click through to fill out account information and identification.  It will require a phone number and a credit card, but you won't be charged anything.
 
-After all that's done, you will once again be put back to the Portal Dashboard.
+After all that's done, you will once again be put back to the Portal Dashboard.  Click on **Create Resources** again, select **AI + Machine Learning** followed by **Computer Vision** again, and this time the following form will appear:
 
 <p align="center">
 <img src="https://github.com/caltechlibrary/handprint/raw/master/.graphics/azure-create-computer-vision.png">
