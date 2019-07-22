@@ -6,4 +6,4 @@ The process explained in the [Amazon documentation](https://docs.aws.amazon.com/
 2. In the navigation pane, choose **Users**.
 3. Choose the name of the user you created in Create an IAM User.
 4. Choose the **Security credentials** tab.
-5. Choose **Create access key**. Then choose **Download .csv file** to save the access key ID and secret access key to a CSV file on your computer. Store the file in a secure location. You will not have access to the secret access key again after this dialog box closes. After you have downloaded the CSV file, choose Close.
+5. Choose **Create access key**. Then choose **Download .csv file** to save the access key ID and secret access key to a CSV file on your computer. Store the file in a secure location. You will not have access to the secret access key again after this dialog box closes. After you have downloaded the CSV file, click the **Close** button.
