@@ -2,4 +2,4 @@ This wiki includes notes about various topics related to [Handprint](https://git
 
 * [Creating credentials for use with Microsoft Azure](https://github.com/caltechlibrary/handprint/wiki/Getting-Microsoft-Azure-credentials).
 * [Creating credentials for use with Google Cloud Vision](https://github.com/caltechlibrary/handprint/wiki/Getting-Google-Cloud-credentials).
-* [Creating credentials for use with Amazon Rekognition and Textract](https://github.com/caltechlibrary/handprint/wiki/Creating-credentials-for-use-with-Amazon-Rekognition).
+* [Creating credentials for use with Amazon Rekognition and Textract](https://github.com/caltechlibrary/handprint/wiki/Creating-credentials-for-use-with-Amazon-Rekognition-and-Textract).
