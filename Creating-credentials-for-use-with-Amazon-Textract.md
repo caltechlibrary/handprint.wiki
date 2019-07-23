@@ -1,4 +1,4 @@
-The process explained in the [Amazon documentation](https://docs.aws.amazon.com/rekognition/latest/dg/getting-started.html) requires getting an AWS account and an IAM user, then enabling an access key.  The AWS account is typically created by a designated organizational administrator.  Once you have an account, here is a summary of enabling API access.
+The process explained in the [Amazon documentation](https://docs.aws.amazon.com/textract/latest/dg/setting-up.html) requires getting an AWS account and an IAM user, then enabling an access key.  The AWS account is typically created by a designated organizational administrator.  Once you have an account, here is a summary of enabling API access.
 
 ## 1. Create an access key
 
