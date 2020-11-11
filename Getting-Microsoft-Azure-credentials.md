@@ -26,7 +26,7 @@ After all that's done, you will once again be put back to the Portal Dashboard. 
 <img src="https://github.com/caltechlibrary/handprint/raw/master/.graphics/azure-create-computer-vision.png">
 </p>
 
-Fill in the blanks in this form. Give the service a name (for your own organizational purposes), keep the "Free Trial", and for the location, make sure to select `West US`.  For the pricing tier, select the F0 free option.  For the "Resource group", click on the "Create new" link below the blank and create a new resource name &ndash; it can be anything that makes sense, such as "Handprint" or "OCR test" or whatever.
+Fill in the blanks in this form. Give the service a name (for your own organizational purposes), keep the "Free Trial", and for the location, select the appropriate endpoint for your geographical location.  For the pricing tier, select the F0 free option.  For the "Resource group", click on the "Create new" link below the blank and create a new resource name &ndash; it can be anything that makes sense, such as "Handprint" or "OCR test" or whatever.
 
 Finally, after the form is done, you should be able to click on the resource name in your Azure Dashboard.  This should lead to a page that looks somewhat like this:
 
@@ -34,4 +34,4 @@ Finally, after the form is done, you should be able to click on the resource nam
 <img src="https://github.com/caltechlibrary/handprint/raw/master/.graphics/azure-get-keys.png">
 </p>
 
-Double-check that the API endpoint begins with `https://westus.api.cognitive.microsoft.com` in Section 2 and then click on the **Keys** link in Section 1. The key will be a string such as `"18de248475134eb49ae4a4e94b93461c"`. The next page will provide two keys.  You can copy either one and use it in the `microsoft.json` file described in the [instructions for installing Handprint](https://github.com/caltechlibrary/handprint).
+Make note of the first part of the endpoint URI shown under the Section 2 heading.  (In this example, it's "https://westus.api.cognitive.microsoft.com" – ignore the rest of the URL.)  Click on the **Keys** link in Section 1. The key will be a string such as `"18de248475134eb49ae4a4e94b93461c"`. The next page will provide two keys.  You can copy either key, and the endpoint URI, and use them in the JSON file used for the Microsoft credentials file described in the [instructions for installing Handprint](https://github.com/caltechlibrary/handprint).
