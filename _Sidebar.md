@@ -3,3 +3,5 @@ __[[Table of Contents|Home#table-of-contents]]__<span data-toc-begin></span>
 * [Google Cloud Vision credentials](https://github.com/caltechlibrary/handprint/wiki/Getting-Google-Cloud-credentials).
 * [Amazon credentials](https://github.com/caltechlibrary/handprint/wiki/Creating-credentials-for-use-with-Amazon-Rekognition-and-Textract).
 <span data-toc-end></span>
+
+![](https://raw.githubusercontent.com/caltechlibrary/handprint/master/.graphics/noun_Hand_733265.svg)
