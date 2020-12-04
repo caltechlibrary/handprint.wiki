@@ -5,5 +5,5 @@ __[[Table of Contents|Home#table-of-contents]]__<span data-toc-begin></span>
 <span data-toc-end></span>
 
 <div align="center">
-![](https://raw.githubusercontent.com/caltechlibrary/handprint/master/.graphics/noun_Hand_733265.png)
+<img src="https://raw.githubusercontent.com/caltechlibrary/handprint/master/.graphics/noun_Hand_733265.png">
 </div>
