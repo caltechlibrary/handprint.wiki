@@ -8,4 +8,4 @@ __[[Table of Contents|Home#table-of-contents]]__<span data-toc-begin></span>
 <img src="https://raw.githubusercontent.com/caltechlibrary/handprint/master/.graphics/noun_Hand_733265.png">
 </div>
 
-The contents of this wiki are made available under a [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) license.
+The contents of this wiki are made available under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
